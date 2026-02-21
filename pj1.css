@@ -1,0 +1,40 @@
+*{ margin: 0px; padding: 0px;}
+body{
+    font-family: sans-serif, verdana;
+    background-color: rgb(62, 62, 63);
+    padding: 20px;
+    color: rgb(27, 20, 20);
+}
+h1{
+    text-align: center;
+    color: gold;
+}
+#c{
+    position: relative;
+    top: 75px;
+    
+}
+input{
+    font-size: 1.3rem;
+}
+#a{
+    color: blue;
+}
+#b{
+    color: goldenrod;
+    position: relative;
+    top: 70px;
+    font-size: 1.5rem;
+    right: 60px;
+}
+#d{
+    margin-top: 50px;
+}
+h2{
+    font-size: 1.4rem;
+    position: relative;
+    top: 30px;
+}
+span{ position: relative; top:50px;}
+#e{ font-weight:bold; color:blue}
+#div{ color: blue; font-size: 1.3rem; position: relative; top:50px}
